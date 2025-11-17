@@ -1,2 +1,0 @@
-1° - Selecionar as empresas que serão analisadas;
-2° - Coletar as informações financeiras necessárias para a análise;
