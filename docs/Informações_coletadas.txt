@@ -1,0 +1,68 @@
+Aqui vou anotar quais informações eu preciso para fazer o treinamento dos 3 modelos:
+
+Primeiro modelo Piotroski F-Score:
+    - ROA:
+        -> Lucro Liquido;
+        -> Ativo Total;
+
+    - CFO:
+        -> Caixa Liquido de Atividade Operacionais;
+
+    - Alavancagem:
+        -> Divida de Longo Prazo ou Passivo Não Circulante;
+
+    - Liquidez:
+        -> Ativo Circulante;
+        -> Passivo Circulante;
+    
+    - Finaciamento:
+        -> Variação de Capital Social (Capital Social);
+
+    - Margem Bruta:
+        -> Lucro Bruto (Receita Liquida - Custo dos bens/serviços vendidos);
+        -> Receita Liquida
+
+Segundo Modelo DuPont Analysis:
+    - Margem de Lucro:
+        -> Lucro Liquido;
+        -> Receita Liquida;
+
+    - Giro de Ativos:
+        -> Receita Liquida;
+        -> Ativo Total;
+
+    - Alavancagem Financeira:
+        -> Ativo Total;
+        -> Patrimônio Liquido;
+
+Terceiro Modelo Magic Formula:
+    -> EBIT:
+        - Lucro Liquido;
+        - Impostos
+
+    -> Capital Investido:
+        - (Contas a Receber + Estoque + Imobilizado + Intangível)
+        - Passivo Circulante (70% do Passivo Circulante);
+
+    -> EV (Enterprise Value):
+        - Ativo Total
+        - Caixa das atividades operacionais;
+
+
+
+Lista de Todas as infos Necesarias:
+    - Lucro líquido ✅
+    - Ativo total ✅
+    - Caixa das atividades operacionais ✅
+    - Dívida de longo prazo ✅
+    - Ativo circulante ✅
+    - Passivo circulante ✅
+    - Capital Social ✅
+    - Receita líquida ✅
+    - Custo dos bens/serviços vendidos ✅
+    - Patrimônio Liquido ✅
+    - EBIT (Lucro antes de juros e impostos) ✅
+    - Contas a Receber ✅
+    - Estoque ✅
+    - Imobilizado ✅
+    - Intangível ✅

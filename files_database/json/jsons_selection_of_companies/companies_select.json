@@ -1,0 +1,587 @@
+{
+    "POSITIVO_TEC": {
+        "ticker": "POSI3"
+    },
+    "OCEANPACT": {
+        "ticker": "OPCT3"
+    },
+    "ENEVA": {
+        "ticker": "ENEV3"
+    },
+    "PETZ": {
+        "ticker": "PETZ3"
+    },
+    "AMBIPAR": {
+        "ticker": "AMBP3"
+    },
+    "Even": {
+        "ticker": "EVEN3"
+    },
+    "TUPY": {
+        "ticker": "TUPY3"
+    },
+    "HAPVIDA": {
+        "ticker": "HAPV3"
+    },
+    "AURA_360": {
+        "ticker": "AURA33"
+    },
+    "AUREN": {
+        "ticker": "AURE3"
+    },
+    "JALLESMACHAD": {
+        "ticker": "JALL3"
+    },
+    "HIDROVIAS": {
+        "ticker": "HBSA3"
+    },
+    "SIMPAR": {
+        "ticker": "SIMH3"
+    },
+    "CVC_BRASIL": {
+        "ticker": "CVCB3"
+    },
+    "ENJOEI": {
+        "ticker": "ENJU3"
+    },
+    "ZAMP_S_A": {
+        "ticker": "ZAMP3"
+    },
+    "Minerva": {
+        "ticker": "BEEF3"
+    },
+    "QUERO_QUERO": {
+        "ticker": "LJQQ3"
+    },
+    "MULTILASER": {
+        "ticker": "MLAS3"
+    },
+    "CSN": {
+        "ticker": "CSNA3"
+    },
+    "AZT_ENERGIA": {
+        "ticker": "AZTE3"
+    },
+    "AUTOMOB": {
+        "ticker": "AMOB3"
+    },
+    "GAFISA": {
+        "ticker": "GFSA3"
+    },
+    "PORTOBELLO_S_A": {
+        "ticker": "PTBL3"
+    },
+    "MRV": {
+        "ticker": "MRVE3"
+    },
+    "AZEVEDO_&_TRAVASSOS": {
+        "ticker": "AZEV3"
+    },
+    "GRUPO_NATURA": {
+        "ticker": "NTCO3"
+    },
+    "ONCOCLINICAS": {
+        "ticker": "ONCO3"
+    },
+    "RECRUSUL": {
+        "ticker": "RCSL4"
+    },
+    "RAIZEN": {
+        "ticker": "RAIZ4"
+    },
+    "DIAGNOSTICOS_DA_AMERICA_SA": {
+        "ticker": "DASA3"
+    },
+    "BRASKEM": {
+        "ticker": "BRKM5"
+    },
+    "CASAS_BAHIA": {
+        "ticker": "BHIA3"
+    },
+    "PÃO_DE_AÇÚCAR": {
+        "ticker": "PCAR3"
+    },
+    "COSAN_SA_INDUSTRIA_E_COMERCIO": {
+        "ticker": "CSAN3"
+    },
+    "GRUPO_TOKY": {
+        "ticker": "TOKY3"
+    },
+    "VIVEO": {
+        "ticker": "VVEO3"
+    },
+    "INFRACOMM": {
+        "ticker": "IFCM3"
+    },
+    "OI": {
+        "ticker": "OIBR3"
+    },
+    "AZUL": {
+        "ticker": "AZUL4"
+    },
+    "AMERICANAS": {
+        "ticker": "AMER3"
+    },
+    "LIGHT_SA": {
+        "ticker": "LIGT3"
+    },
+    "PETRORIO": {
+        "ticker": "PRIO3"
+    },
+    "JHSF_Part": {
+        "ticker": "JHSF3"
+    },
+    "VITRUEDUCA": {
+        "ticker": "VTRU3"
+    },
+    "BANRISUL_S_A": {
+        "ticker": "BRSR6"
+    },
+    "BANCO_DO_BRASIL_S_A": {
+        "ticker": "BBAS3"
+    },
+    "SANEPAR": {
+        "ticker": "SAPR3"
+    },
+    "VIBRA": {
+        "ticker": "VBBR3"
+    },
+    "ISA_ENERGIA": {
+        "ticker": "ISAE4"
+    },
+    "BANCO_BMG": {
+        "ticker": "BMGB4"
+    },
+    "CEMIG": {
+        "ticker": "CMIG3"
+    },
+    "IRANI": {
+        "ticker": "RANI3"
+    },
+    "COGNA": {
+        "ticker": "COGN3"
+    },
+    "LOG_COM_PROP": {
+        "ticker": "LOGG3"
+    },
+    "Pine": {
+        "ticker": "PINE4"
+    },
+    "PETROBRAS": {
+        "ticker": "PETR3"
+    },
+    "TAURUS_ARMAS": {
+        "ticker": "TASA4"
+    },
+    "ABC_Brasil": {
+        "ticker": "ABCB4"
+    },
+    "PETRORECONCA": {
+        "ticker": "RECV3"
+    },
+    "GRENDENE_SA": {
+        "ticker": "GRND3"
+    },
+    "BRADESPAR_S_A": {
+        "ticker": "BRAP4"
+    },
+    "DEXXOS_PAR": {
+        "ticker": "DEXP3"
+    },
+    "BRAVA": {
+        "ticker": "BRAV3"
+    },
+    "Trisul": {
+        "ticker": "TRIS3"
+    },
+    "VALID": {
+        "ticker": "VLID3"
+    },
+    "LAVVI": {
+        "ticker": "LAVV3"
+    },
+    "EUCATEX": {
+        "ticker": "EUCA4"
+    },
+    "CYRELA_BRAZIL_REALTY": {
+        "ticker": "CYRE3"
+    },
+    "EZTec": {
+        "ticker": "EZTC3"
+    },
+    "ENERGISA": {
+        "ticker": "ENGI11"
+    },
+    "SCHULZ": {
+        "ticker": "SHUL4"
+    },
+    "TAESA": {
+        "ticker": "TAEE11"
+    },
+    "MITRE_REALTY": {
+        "ticker": "MTRE3"
+    },
+    "MELNICK": {
+        "ticker": "MELK3"
+    },
+    "BANCO_BRADESCO_S_A": {
+        "ticker": "BBDC4"
+    },
+    "ALLIED": {
+        "ticker": "ALLD3"
+    },
+    "SANTANDER": {
+        "ticker": "SANB4"
+    },
+    "BRASILAGRO": {
+        "ticker": "AGRO3"
+    },
+    "MARCOPOLO": {
+        "ticker": "POMO4"
+    },
+    "GRUPO_SBF": {
+        "ticker": "SBFG3"
+    },
+    "MOURA_DUBEUX": {
+        "ticker": "MDNE3"
+    },
+    "Marfrig": {
+        "ticker": "MRFG3"
+    },
+    "MAHLE_METAL_LEVE": {
+        "ticker": "LEVE3"
+    },
+    "ECORODOVIAS": {
+        "ticker": "ECOR3"
+    },
+    "ULTRAPAR_PARTICIPAÇÕES_SA": {
+        "ticker": "UGPA3"
+    },
+    "WIZ_CO": {
+        "ticker": "WIZC3"
+    },
+    "VULCABRAS_S_A": {
+        "ticker": "VULC3"
+    },
+    "Tenda": {
+        "ticker": "TEND3"
+    },
+    "SABESP": {
+        "ticker": "SBSP3"
+    },
+    "3TENTOS": {
+        "ticker": "TTEN3"
+    },
+    "NEOENERGIA": {
+        "ticker": "NEOE3"
+    },
+    "IOCHPE_MAXION": {
+        "ticker": "MYPK3"
+    },
+    "ITAÚSA": {
+        "ticker": "ITSA3"
+    },
+    "CAMIL": {
+        "ticker": "CAML3"
+    },
+    "ROMI": {
+        "ticker": "ROMI3"
+    },
+    "COPASA_MG": {
+        "ticker": "CSMG3"
+    },
+    "BLAU": {
+        "ticker": "BLAU3"
+    },
+    "CSU_DIGITAL": {
+        "ticker": "CSUD3"
+    },
+    "FERBASA": {
+        "ticker": "FESA4"
+    },
+    "PLANOEPLANO": {
+        "ticker": "PLPL3"
+    },
+    "METALÚRGICA_GERDAU": {
+        "ticker": "GOAU4"
+    },
+    "CRUZEIRO_EDU": {
+        "ticker": "CSED3"
+    },
+    "CPFL_ENERGIA_S_A": {
+        "ticker": "CPFE3"
+    },
+    "SYN_PROP_TEC": {
+        "ticker": "SYNE3"
+    },
+    "Suzano_Papel": {
+        "ticker": "SUZB3"
+    },
+    "PROFARMA": {
+        "ticker": "PFRM3"
+    },
+    "MOVIDA": {
+        "ticker": "MOVI3"
+    },
+    "ITAUUNIBANCO": {
+        "ticker": "ITUB4"
+    },
+    "VALE": {
+        "ticker": "VALE3"
+    },
+    "Helbor": {
+        "ticker": "HBOR3"
+    },
+    "Tegma": {
+        "ticker": "TGMA3"
+    },
+    "INTELBRAS": {
+        "ticker": "INTB3"
+    },
+    "UNIPAR_PARTICIPAÇÕES_S_A": {
+        "ticker": "UNIP6"
+    },
+    "UNIFIQUE": {
+        "ticker": "FIQE3"
+    },
+    "AZZAS_2154": {
+        "ticker": "AZZA3"
+    },
+    "KEPLER_WEBER_SA": {
+        "ticker": "KEPL3"
+    },
+    "ANIMA": {
+        "ticker": "ANIM3"
+    },
+    "BRF_Foods": {
+        "ticker": "BRFS3"
+    },
+    "ALUPAR": {
+        "ticker": "ALUP11"
+    },
+    "BR_PARTNERS": {
+        "ticker": "BRBI11"
+    },
+    "MILLS": {
+        "ticker": "MILS3"
+    },
+    "CAIXA_SEGURI": {
+        "ticker": "CXSE3"
+    },
+    "VIVARA_S_A": {
+        "ticker": "VIVA3"
+    },
+    "CEA_MODAS": {
+        "ticker": "CEAB3"
+    },
+    "GERDAU_S_A": {
+        "ticker": "GGBR4"
+    },
+    "PORTO_SEGURO_SA": {
+        "ticker": "PSSA3"
+    },
+    "Multiplan": {
+        "ticker": "MULT3"
+    },
+    "ENGIE_BRASIL": {
+        "ticker": "EGIE3"
+    },
+    "GUARARAPES_CONFECÇÕES": {
+        "ticker": "GUAR3"
+    },
+    "KLABIN": {
+        "ticker": "KLBN3"
+    },
+    "VITTIA": {
+        "ticker": "VITT3"
+    },
+    "COPEL": {
+        "ticker": "CPLE6"
+    },
+    "MELIUZ": {
+        "ticker": "CASH3"
+    },
+    "GRUPO_MATEUS": {
+        "ticker": "GMAT3"
+    },
+    "RANDON_S_A__IMPLEMENTOS_E_PARTICIPAÇÕES": {
+        "ticker": "RAPT4"
+    },
+    "SAO_MARTINHO": {
+        "ticker": "SMTO3"
+    },
+    "Direcional_Engenharia": {
+        "ticker": "DIRR3"
+    },
+    "WILSON_SONS": {
+        "ticker": "PORT3"
+    },
+    "DESKTOPSIGMA": {
+        "ticker": "DESK3"
+    },
+    "CBA": {
+        "ticker": "CBAV3"
+    },
+    "YDUQS_PART": {
+        "ticker": "YDUQ3"
+    },
+    "IGUATEMI_S_A": {
+        "ticker": "IGTI11"
+    },
+    "MATER_DEI": {
+        "ticker": "MATD3"
+    },
+    "ODONTOPREV": {
+        "ticker": "ODPV3"
+    },
+    "SER_EDUCA": {
+        "ticker": "SEER3"
+    },
+    "RENNER": {
+        "ticker": "LREN3"
+    },
+    "EQUATORIAL_ENERGIA_S_A": {
+        "ticker": "EQTL3"
+    },
+    "CURY_S_A": {
+        "ticker": "CURY3"
+    },
+    "BTGP_BANCO": {
+        "ticker": "BPAC11"
+    },
+    "CSNMINERACAO": {
+        "ticker": "CMIN3"
+    },
+    "BANCO_PAN": {
+        "ticker": "BPAN4"
+    },
+    "FLEURY": {
+        "ticker": "FLRY3"
+    },
+    "AMBEV_S_A": {
+        "ticker": "ABEV3"
+    },
+    "PANVEL_FARMÁCIAS": {
+        "ticker": "PNVL3"
+    },
+    "SLC_Agricola": {
+        "ticker": "SLCE3"
+    },
+    "JULIO_SIMOES": {
+        "ticker": "JSLG3"
+    },
+    "BEMOBI_TECH": {
+        "ticker": "BMOB3"
+    },
+    "MOTIVA_SA": {
+        "ticker": "MOTV3"
+    },
+    "MAGAZ_LUIZA": {
+        "ticker": "MGLU3"
+    },
+    "BOA_SAFRA": {
+        "ticker": "SOJA3"
+    },
+    "B3": {
+        "ticker": "B3SA3"
+    },
+    "PAGUE_MENOS": {
+        "ticker": "PGMN3"
+    },
+    "USIMINAS": {
+        "ticker": "USIM3"
+    },
+    "ASSAI": {
+        "ticker": "ASAI3"
+    },
+    "SBPAR": {
+        "ticker": "STBP3"
+    },
+    "ELETROBRÁS": {
+        "ticker": "ELET6"
+    },
+    "LOCALIZA_RENT_A_CAR": {
+        "ticker": "RENT3"
+    },
+    "VAMOS": {
+        "ticker": "VAMO3"
+    },
+    "M_DIASBRANCO": {
+        "ticker": "MDIA3"
+    },
+    "ALLOS": {
+        "ticker": "ALOS3"
+    },
+    "GPS": {
+        "ticker": "GGPS3"
+    },
+    "TRACK_FIELD": {
+        "ticker": "TFCO4"
+    },
+    "NATURA_COSMETICOS_SA": {
+        "ticker": "NATU3"
+    },
+    "ARMAC": {
+        "ticker": "ARML3"
+    },
+    "TELEF_BRASIL": {
+        "ticker": "VIVT3"
+    },
+    "FRAS_LE_S_A": {
+        "ticker": "FRAS3"
+    },
+    "HYPERA": {
+        "ticker": "HYPE3"
+    },
+    "HBR_REALTY": {
+        "ticker": "HBRE3"
+    },
+    "REDE_D_OR": {
+        "ticker": "RDOR3"
+    },
+    "DEXCO": {
+        "ticker": "DXCO3"
+    },
+    "WEG_SA": {
+        "ticker": "WEGE3"
+    },
+    "BRISANET": {
+        "ticker": "BRST3"
+    },
+    "ALPARGATAS": {
+        "ticker": "ALPA4"
+    },
+    "RAIADROGASIL": {
+        "ticker": "RADL3"
+    },
+    "EMBRAER": {
+        "ticker": "EMBR3"
+    },
+    "SMART_FIT": {
+        "ticker": "SMFT3"
+    },
+    "TOTVS": {
+        "ticker": "TOTS3"
+    },
+    "RUMO_S_A": {
+        "ticker": "RAIL3"
+    },
+    "TIM": {
+        "ticker": "TIMS3"
+    },
+    "QUALICORP": {
+        "ticker": "QUAL3"
+    },
+    "PRINER": {
+        "ticker": "PRNR3"
+    },
+    "LOCAWEB": {
+        "ticker": "LWSA3"
+    },
+    "SERENA": {
+        "ticker": "SRNA3"
+    },
+    "ORIZON": {
+        "ticker": "ORVR3"
+    }
+}

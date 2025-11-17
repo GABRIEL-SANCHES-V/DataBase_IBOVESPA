@@ -1,0 +1,977 @@
+{
+    "POSITIVO_TEC": {
+        "ticker": "POSI3",
+        "subsetor": "Tecnologia Da Informacao",
+        "segmento": "Computadores e Equipamentos"
+    },
+    "OCEANPACT": {
+        "ticker": "OPCT3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Transporte Hidroviário"
+    },
+    "ENEVA": {
+        "ticker": "ENEV3",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Energia Elétrica"
+    },
+    "PETZ": {
+        "ticker": "PETZ3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Produtos Diversos"
+    },
+    "AMBIPAR": {
+        "ticker": "AMBP3",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Água e Saneamento"
+    },
+    "Even": {
+        "ticker": "EVEN3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Incorporações"
+    },
+    "TUPY": {
+        "ticker": "TUPY3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Material Rodoviário"
+    },
+    "HAPVIDA": {
+        "ticker": "HAPV3",
+        "subsetor": "Saude",
+        "segmento": "Serv.Méd.Hospit..Análises e Diagnósticos"
+    },
+    "AURA_360": {
+        "ticker": "AURA33",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Minerais Metálicos"
+    },
+    "AUREN": {
+        "ticker": "AURE3",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Energia Elétrica"
+    },
+    "JALLESMACHAD": {
+        "ticker": "JALL3",
+        "subsetor": "Consumo Nao Ciclico",
+        "segmento": "Açucar e Alcool"
+    },
+    "HIDROVIAS": {
+        "ticker": "HBSA3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Transporte Hidroviário"
+    },
+    "SIMPAR": {
+        "ticker": "SIMH3",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Holdings Diversificadas"
+    },
+    "CVC_BRASIL": {
+        "ticker": "CVCB3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Viagens e Turismo"
+    },
+    "ENJOEI": {
+        "ticker": "ENJU3",
+        "subsetor": "Tecnologia Da Informacao",
+        "segmento": "Programas e Serviços"
+    },
+    "ZAMP_S_A": {
+        "ticker": "ZAMP3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Restaurante e Similares"
+    },
+    "Minerva": {
+        "ticker": "BEEF3",
+        "subsetor": "Consumo Nao Ciclico",
+        "segmento": "Carnes e Derivados"
+    },
+    "QUERO_QUERO": {
+        "ticker": "LJQQ3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Produtos Diversos"
+    },
+    "MULTILASER": {
+        "ticker": "MLAS3",
+        "subsetor": "Tecnologia Da Informacao",
+        "segmento": "Computadores e Equipamentos"
+    },
+    "CSN": {
+        "ticker": "CSNA3",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Siderurgia"
+    },
+    "AZT_ENERGIA": {
+        "ticker": "AZTE3",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Petroquímicos"
+    },
+    "AUTOMOB": {
+        "ticker": "AMOB3",
+        "subsetor": "Petroleo Gas E Biocombustiveis",
+        "segmento": "Equipamentos e Serviços"
+    },
+    "GAFISA": {
+        "ticker": "GFSA3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Incorporações"
+    },
+    "PORTOBELLO_S_A": {
+        "ticker": "PTBL3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Produtos para Construção"
+    },
+    "MRV": {
+        "ticker": "MRVE3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Incorporações"
+    },
+    "AZEVEDO_&_TRAVASSOS": {
+        "ticker": "AZEV3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Construção Pesada"
+    },
+    "GRUPO_NATURA": {
+        "ticker": "NTCO3",
+        "subsetor": "Consumo Nao Ciclico",
+        "segmento": "Produtos de Uso Pessoal"
+    },
+    "ONCOCLINICAS": {
+        "ticker": "ONCO3",
+        "subsetor": "Saude",
+        "segmento": "Serv.Méd.Hospit..Análises e Diagnósticos"
+    },
+    "RECRUSUL": {
+        "ticker": "RCSL4",
+        "subsetor": "Bens Industriais",
+        "segmento": "Material Rodoviário"
+    },
+    "RAIZEN": {
+        "ticker": "RAIZ4",
+        "subsetor": "Petroleo Gas E Biocombustiveis",
+        "segmento": "Exploração. Refino e Distribuição"
+    },
+    "DIAGNOSTICOS_DA_AMERICA_SA": {
+        "ticker": "DASA3",
+        "subsetor": "Saude",
+        "segmento": "Serv.Méd.Hospit..Análises e Diagnósticos"
+    },
+    "BRASKEM": {
+        "ticker": "BRKM5",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Petroquímicos"
+    },
+    "CASAS_BAHIA": {
+        "ticker": "BHIA3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Eletrodomésticos"
+    },
+    "PÃO_DE_AÇÚCAR": {
+        "ticker": "PCAR3",
+        "subsetor": "Consumo Nao Ciclico",
+        "segmento": "Alimentos"
+    },
+    "COSAN_SA_INDUSTRIA_E_COMERCIO": {
+        "ticker": "CSAN3",
+        "subsetor": "Petroleo Gas E Biocombustiveis",
+        "segmento": "Exploração. Refino e Distribuição"
+    },
+    "GRUPO_TOKY": {
+        "ticker": "TOKY3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Produtos Diversos"
+    },
+    "VIVEO": {
+        "ticker": "VVEO3",
+        "subsetor": "Saude",
+        "segmento": "Serv.Méd.Hospit..Análises e Diagnósticos"
+    },
+    "INFRACOMM": {
+        "ticker": "IFCM3",
+        "subsetor": "Tecnologia Da Informacao",
+        "segmento": "Programas e Serviços"
+    },
+    "OI": {
+        "ticker": "OIBR3",
+        "subsetor": "Comunicacoes",
+        "segmento": "Telecomunicações"
+    },
+    "AZUL": {
+        "ticker": "AZUL4",
+        "subsetor": "Bens Industriais",
+        "segmento": "Transporte Aéreo"
+    },
+    "AMERICANAS": {
+        "ticker": "AMER3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Produtos Diversos"
+    },
+    "LIGHT_SA": {
+        "ticker": "LIGT3",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Energia Elétrica"
+    },
+    "PETRORIO": {
+        "ticker": "PRIO3",
+        "subsetor": "Petroleo Gas E Biocombustiveis",
+        "segmento": "Exploração. Refino e Distribuição"
+    },
+    "JHSF_Part": {
+        "ticker": "JHSF3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Incorporações"
+    },
+    "VITRUEDUCA": {
+        "ticker": "VTRU3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Serviços Educacionais"
+    },
+    "BANRISUL_S_A": {
+        "ticker": "BRSR6",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Bancos"
+    },
+    "BANCO_DO_BRASIL_S_A": {
+        "ticker": "BBAS3",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Bancos"
+    },
+    "SANEPAR": {
+        "ticker": "SAPR3",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Água e Saneamento"
+    },
+    "VIBRA": {
+        "ticker": "VBBR3",
+        "subsetor": "Petroleo Gas E Biocombustiveis",
+        "segmento": "Exploração. Refino e Distribuição"
+    },
+    "ISA_ENERGIA": {
+        "ticker": "ISAE4",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Energia Elétrica"
+    },
+    "BANCO_BMG": {
+        "ticker": "BMGB4",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Bancos"
+    },
+    "CEMIG": {
+        "ticker": "CMIG3",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Energia Elétrica"
+    },
+    "IRANI": {
+        "ticker": "RANI3",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Embalagens"
+    },
+    "COGNA": {
+        "ticker": "COGN3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Serviços Educacionais"
+    },
+    "LOG_COM_PROP": {
+        "ticker": "LOGG3",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Exploração de Imóveis"
+    },
+    "Pine": {
+        "ticker": "PINE4",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Bancos"
+    },
+    "PETROBRAS": {
+        "ticker": "PETR3",
+        "subsetor": "Petroleo Gas E Biocombustiveis",
+        "segmento": "Exploração. Refino e Distribuição"
+    },
+    "TAURUS_ARMAS": {
+        "ticker": "TASA4",
+        "subsetor": "Bens Industriais",
+        "segmento": "Armas e Munições"
+    },
+    "ABC_Brasil": {
+        "ticker": "ABCB4",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Bancos"
+    },
+    "PETRORECONCA": {
+        "ticker": "RECV3",
+        "subsetor": "Petroleo Gas E Biocombustiveis",
+        "segmento": "Exploração. Refino e Distribuição"
+    },
+    "GRENDENE_SA": {
+        "ticker": "GRND3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Calçados"
+    },
+    "BRADESPAR_S_A": {
+        "ticker": "BRAP4",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Minerais Metálicos"
+    },
+    "DEXXOS_PAR": {
+        "ticker": "DEXP3",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Petroquímicos"
+    },
+    "BRAVA": {
+        "ticker": "BRAV3",
+        "subsetor": "Petroleo Gas E Biocombustiveis",
+        "segmento": "Exploração. Refino e Distribuição"
+    },
+    "Trisul": {
+        "ticker": "TRIS3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Incorporações"
+    },
+    "VALID": {
+        "ticker": "VLID3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Serviços Diversos"
+    },
+    "LAVVI": {
+        "ticker": "LAVV3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Incorporações"
+    },
+    "EUCATEX": {
+        "ticker": "EUCA4",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Madeira"
+    },
+    "CYRELA_BRAZIL_REALTY": {
+        "ticker": "CYRE3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Incorporações"
+    },
+    "EZTec": {
+        "ticker": "EZTC3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Incorporações"
+    },
+    "ENERGISA": {
+        "ticker": "ENGI11",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Energia Elétrica"
+    },
+    "SCHULZ": {
+        "ticker": "SHUL4",
+        "subsetor": "Bens Industriais",
+        "segmento": "Motores . Compressores e Outros"
+    },
+    "TAESA": {
+        "ticker": "TAEE11",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Energia Elétrica"
+    },
+    "MITRE_REALTY": {
+        "ticker": "MTRE3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Incorporações"
+    },
+    "MELNICK": {
+        "ticker": "MELK3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Incorporações"
+    },
+    "BANCO_BRADESCO_S_A": {
+        "ticker": "BBDC4",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Bancos"
+    },
+    "ALLIED": {
+        "ticker": "ALLD3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Eletrodomésticos"
+    },
+    "SANTANDER": {
+        "ticker": "SANB4",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Bancos"
+    },
+    "BRASILAGRO": {
+        "ticker": "AGRO3",
+        "subsetor": "Consumo Nao Ciclico",
+        "segmento": "Agricultura"
+    },
+    "MARCOPOLO": {
+        "ticker": "POMO4",
+        "subsetor": "Bens Industriais",
+        "segmento": "Material Rodoviário"
+    },
+    "GRUPO_SBF": {
+        "ticker": "SBFG3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Produtos Diversos"
+    },
+    "MOURA_DUBEUX": {
+        "ticker": "MDNE3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Incorporações"
+    },
+    "Marfrig": {
+        "ticker": "MRFG3",
+        "subsetor": "Consumo Nao Ciclico",
+        "segmento": "Carnes e Derivados"
+    },
+    "MAHLE_METAL_LEVE": {
+        "ticker": "LEVE3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Automóveis e Motocicletas"
+    },
+    "ECORODOVIAS": {
+        "ticker": "ECOR3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Exploração de Rodovias"
+    },
+    "ULTRAPAR_PARTICIPAÇÕES_SA": {
+        "ticker": "UGPA3",
+        "subsetor": "Petroleo Gas E Biocombustiveis",
+        "segmento": "Exploração. Refino e Distribuição"
+    },
+    "WIZ_CO": {
+        "ticker": "WIZC3",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Corretoras de Seguros"
+    },
+    "VULCABRAS_S_A": {
+        "ticker": "VULC3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Calçados"
+    },
+    "Tenda": {
+        "ticker": "TEND3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Incorporações"
+    },
+    "SABESP": {
+        "ticker": "SBSP3",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Água e Saneamento"
+    },
+    "3TENTOS": {
+        "ticker": "TTEN3",
+        "subsetor": "Consumo Nao Ciclico",
+        "segmento": "Agricultura"
+    },
+    "NEOENERGIA": {
+        "ticker": "NEOE3",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Energia Elétrica"
+    },
+    "IOCHPE_MAXION": {
+        "ticker": "MYPK3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Automóveis e Motocicletas"
+    },
+    "ITAÚSA": {
+        "ticker": "ITSA3",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Bancos"
+    },
+    "CAMIL": {
+        "ticker": "CAML3",
+        "subsetor": "Consumo Nao Ciclico",
+        "segmento": "Alimentos Diversos"
+    },
+    "ROMI": {
+        "ticker": "ROMI3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Máq. e Equip. Industriais"
+    },
+    "COPASA_MG": {
+        "ticker": "CSMG3",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Água e Saneamento"
+    },
+    "BLAU": {
+        "ticker": "BLAU3",
+        "subsetor": "Saude",
+        "segmento": "Medicamentos e Outros Produtos"
+    },
+    "CSU_DIGITAL": {
+        "ticker": "CSUD3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Serviços Diversos"
+    },
+    "FERBASA": {
+        "ticker": "FESA4",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Siderurgia"
+    },
+    "PLANOEPLANO": {
+        "ticker": "PLPL3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Incorporações"
+    },
+    "METALÚRGICA_GERDAU": {
+        "ticker": "GOAU4",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Siderurgia"
+    },
+    "CRUZEIRO_EDU": {
+        "ticker": "CSED3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Serviços Educacionais"
+    },
+    "CPFL_ENERGIA_S_A": {
+        "ticker": "CPFE3",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Energia Elétrica"
+    },
+    "SYN_PROP_TEC": {
+        "ticker": "SYNE3",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Exploração de Imóveis"
+    },
+    "Suzano_Papel": {
+        "ticker": "SUZB3",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Papel e Celulose"
+    },
+    "PROFARMA": {
+        "ticker": "PFRM3",
+        "subsetor": "Saude",
+        "segmento": "Medicamentos e Outros Produtos"
+    },
+    "MOVIDA": {
+        "ticker": "MOVI3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Aluguel de carros"
+    },
+    "ITAUUNIBANCO": {
+        "ticker": "ITUB4",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Bancos"
+    },
+    "VALE": {
+        "ticker": "VALE3",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Minerais Metálicos"
+    },
+    "Helbor": {
+        "ticker": "HBOR3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Incorporações"
+    },
+    "Tegma": {
+        "ticker": "TGMA3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Transporte Rodoviário"
+    },
+    "INTELBRAS": {
+        "ticker": "INTB3",
+        "subsetor": "Tecnologia Da Informacao",
+        "segmento": "Computadores e Equipamentos"
+    },
+    "UNIPAR_PARTICIPAÇÕES_S_A": {
+        "ticker": "UNIP6",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Químicos Diversos"
+    },
+    "UNIFIQUE": {
+        "ticker": "FIQE3",
+        "subsetor": "Comunicacoes",
+        "segmento": "Telecomunicações"
+    },
+    "AZZAS_2154": {
+        "ticker": "AZZA3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Tecidos. Vestuário e Calçados"
+    },
+    "KEPLER_WEBER_SA": {
+        "ticker": "KEPL3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Máq. e Equip. Industriais"
+    },
+    "ANIMA": {
+        "ticker": "ANIM3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Serviços Educacionais"
+    },
+    "BRF_Foods": {
+        "ticker": "BRFS3",
+        "subsetor": "Consumo Nao Ciclico",
+        "segmento": "Carnes e Derivados"
+    },
+    "ALUPAR": {
+        "ticker": "ALUP11",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Energia Elétrica"
+    },
+    "BR_PARTNERS": {
+        "ticker": "BRBI11",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Bancos"
+    },
+    "MILLS": {
+        "ticker": "MILS3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Serviços Diversos"
+    },
+    "CAIXA_SEGURI": {
+        "ticker": "CXSE3",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Corretoras de Seguros"
+    },
+    "VIVARA_S_A": {
+        "ticker": "VIVA3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Acessórios"
+    },
+    "CEA_MODAS": {
+        "ticker": "CEAB3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Tecidos. Vestuário e Calçados"
+    },
+    "GERDAU_S_A": {
+        "ticker": "GGBR4",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Siderurgia"
+    },
+    "PORTO_SEGURO_SA": {
+        "ticker": "PSSA3",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Seguradoras"
+    },
+    "Multiplan": {
+        "ticker": "MULT3",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Exploração de Imóveis"
+    },
+    "ENGIE_BRASIL": {
+        "ticker": "EGIE3",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Energia Elétrica"
+    },
+    "GUARARAPES_CONFECÇÕES": {
+        "ticker": "GUAR3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Tecidos. Vestuário e Calçados"
+    },
+    "KLABIN": {
+        "ticker": "KLBN3",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Papel e Celulose"
+    },
+    "VITTIA": {
+        "ticker": "VITT3",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Fertilizantes e Defensivos"
+    },
+    "COPEL": {
+        "ticker": "CPLE6",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Energia Elétrica"
+    },
+    "MELIUZ": {
+        "ticker": "CASH3",
+        "subsetor": "Tecnologia Da Informacao",
+        "segmento": "Programas e Serviços"
+    },
+    "GRUPO_MATEUS": {
+        "ticker": "GMAT3",
+        "subsetor": "Consumo Nao Ciclico",
+        "segmento": "Alimentos"
+    },
+    "RANDON_S_A__IMPLEMENTOS_E_PARTICIPAÇÕES": {
+        "ticker": "RAPT4",
+        "subsetor": "Bens Industriais",
+        "segmento": "Material Rodoviário"
+    },
+    "SAO_MARTINHO": {
+        "ticker": "SMTO3",
+        "subsetor": "Consumo Nao Ciclico",
+        "segmento": "Açucar e Alcool"
+    },
+    "Direcional_Engenharia": {
+        "ticker": "DIRR3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Incorporações"
+    },
+    "WILSON_SONS": {
+        "ticker": "PORT3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Serviços de Apoio e Armazenagem"
+    },
+    "DESKTOPSIGMA": {
+        "ticker": "DESK3",
+        "subsetor": "Comunicacoes",
+        "segmento": "Telecomunicações"
+    },
+    "CBA": {
+        "ticker": "CBAV3",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Minerais Metálicos"
+    },
+    "YDUQS_PART": {
+        "ticker": "YDUQ3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Serviços Educacionais"
+    },
+    "IGUATEMI_S_A": {
+        "ticker": "IGTI11",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Exploração de Imóveis"
+    },
+    "MATER_DEI": {
+        "ticker": "MATD3",
+        "subsetor": "Saude",
+        "segmento": "Serv.Méd.Hospit..Análises e Diagnósticos"
+    },
+    "ODONTOPREV": {
+        "ticker": "ODPV3",
+        "subsetor": "Saude",
+        "segmento": "Serv.Méd.Hospit..Análises e Diagnósticos"
+    },
+    "SER_EDUCA": {
+        "ticker": "SEER3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Serviços Educacionais"
+    },
+    "RENNER": {
+        "ticker": "LREN3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Tecidos. Vestuário e Calçados"
+    },
+    "EQUATORIAL_ENERGIA_S_A": {
+        "ticker": "EQTL3",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Energia Elétrica"
+    },
+    "CURY_S_A": {
+        "ticker": "CURY3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Incorporações"
+    },
+    "BTGP_BANCO": {
+        "ticker": "BPAC11",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Bancos"
+    },
+    "CSNMINERACAO": {
+        "ticker": "CMIN3",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Minerais Metálicos"
+    },
+    "BANCO_PAN": {
+        "ticker": "BPAN4",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Bancos"
+    },
+    "FLEURY": {
+        "ticker": "FLRY3",
+        "subsetor": "Saude",
+        "segmento": "Serv.Méd.Hospit..Análises e Diagnósticos"
+    },
+    "AMBEV_S_A": {
+        "ticker": "ABEV3",
+        "subsetor": "Consumo Nao Ciclico",
+        "segmento": "Cervejas e Refrigerantes"
+    },
+    "PANVEL_FARMÁCIAS": {
+        "ticker": "PNVL3",
+        "subsetor": "Saude",
+        "segmento": "Medicamentos e Outros Produtos"
+    },
+    "SLC_Agricola": {
+        "ticker": "SLCE3",
+        "subsetor": "Consumo Nao Ciclico",
+        "segmento": "Agricultura"
+    },
+    "JULIO_SIMOES": {
+        "ticker": "JSLG3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Transporte Rodoviário"
+    },
+    "BEMOBI_TECH": {
+        "ticker": "BMOB3",
+        "subsetor": "Tecnologia Da Informacao",
+        "segmento": "Programas e Serviços"
+    },
+    "MOTIVA_SA": {
+        "ticker": "MOTV3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Exploração de Rodovias"
+    },
+    "MAGAZ_LUIZA": {
+        "ticker": "MGLU3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Eletrodomésticos"
+    },
+    "BOA_SAFRA": {
+        "ticker": "SOJA3",
+        "subsetor": "Consumo Nao Ciclico",
+        "segmento": "Agricultura"
+    },
+    "B3": {
+        "ticker": "B3SA3",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Serviços Financeiros Diversos"
+    },
+    "PAGUE_MENOS": {
+        "ticker": "PGMN3",
+        "subsetor": "Saude",
+        "segmento": "Medicamentos e Outros Produtos"
+    },
+    "USIMINAS": {
+        "ticker": "USIM3",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Siderurgia"
+    },
+    "ASSAI": {
+        "ticker": "ASAI3",
+        "subsetor": "Consumo Nao Ciclico",
+        "segmento": "Alimentos"
+    },
+    "SBPAR": {
+        "ticker": "STBP3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Serviços de Apoio e Armazenagem"
+    },
+    "ELETROBRÁS": {
+        "ticker": "ELET6",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Energia Elétrica"
+    },
+    "LOCALIZA_RENT_A_CAR": {
+        "ticker": "RENT3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Aluguel de carros"
+    },
+    "VAMOS": {
+        "ticker": "VAMO3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Máq. e Equip. Construção e Agrícolas"
+    },
+    "M_DIASBRANCO": {
+        "ticker": "MDIA3",
+        "subsetor": "Consumo Nao Ciclico",
+        "segmento": "Alimentos Diversos"
+    },
+    "ALLOS": {
+        "ticker": "ALOS3",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Exploração de Imóveis"
+    },
+    "GPS": {
+        "ticker": "GGPS3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Logística"
+    },
+    "TRACK_FIELD": {
+        "ticker": "TFCO4",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Tecidos. Vestuário e Calçados"
+    },
+    "NATURA_COSMETICOS_SA": {
+        "ticker": "NATU3",
+        "subsetor": "Consumo Nao Ciclico",
+        "segmento": "Produtos de Uso Pessoal"
+    },
+    "ARMAC": {
+        "ticker": "ARML3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Máq. e Equip. Industriais"
+    },
+    "TELEF_BRASIL": {
+        "ticker": "VIVT3",
+        "subsetor": "Comunicacoes",
+        "segmento": "Telecomunicações"
+    },
+    "FRAS_LE_S_A": {
+        "ticker": "FRAS3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Material Rodoviário"
+    },
+    "HYPERA": {
+        "ticker": "HYPE3",
+        "subsetor": "Saude",
+        "segmento": "Medicamentos e Outros Produtos"
+    },
+    "HBR_REALTY": {
+        "ticker": "HBRE3",
+        "subsetor": "Financeiro E Outros",
+        "segmento": "Exploração de Imóveis"
+    },
+    "REDE_D_OR": {
+        "ticker": "RDOR3",
+        "subsetor": "Saude",
+        "segmento": "Serv.Méd.Hospit..Análises e Diagnósticos"
+    },
+    "DEXCO": {
+        "ticker": "DXCO3",
+        "subsetor": "Materiais Basicos",
+        "segmento": "Madeira"
+    },
+    "WEG_SA": {
+        "ticker": "WEGE3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Motores . Compressores e Outros"
+    },
+    "BRISANET": {
+        "ticker": "BRST3",
+        "subsetor": "Comunicacoes",
+        "segmento": "Telecomunicações"
+    },
+    "ALPARGATAS": {
+        "ticker": "ALPA4",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Calçados"
+    },
+    "RAIADROGASIL": {
+        "ticker": "RADL3",
+        "subsetor": "Saude",
+        "segmento": "Medicamentos e Outros Produtos"
+    },
+    "EMBRAER": {
+        "ticker": "EMBR3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Material Aeronáutico e de Defesa"
+    },
+    "SMART_FIT": {
+        "ticker": "SMFT3",
+        "subsetor": "Consumo Ciclico",
+        "segmento": "Atividades Esportivas"
+    },
+    "TOTVS": {
+        "ticker": "TOTS3",
+        "subsetor": "Tecnologia Da Informacao",
+        "segmento": "Programas e Serviços"
+    },
+    "RUMO_S_A": {
+        "ticker": "RAIL3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Transporte Ferroviário"
+    },
+    "TIM": {
+        "ticker": "TIMS3",
+        "subsetor": "Comunicacoes",
+        "segmento": "Telecomunicações"
+    },
+    "QUALICORP": {
+        "ticker": "QUAL3",
+        "subsetor": "Saude",
+        "segmento": "Serv.Méd.Hospit..Análises e Diagnósticos"
+    },
+    "PRINER": {
+        "ticker": "PRNR3",
+        "subsetor": "Bens Industriais",
+        "segmento": "Serviços Diversos"
+    },
+    "LOCAWEB": {
+        "ticker": "LWSA3",
+        "subsetor": "Tecnologia Da Informacao",
+        "segmento": "Programas e Serviços"
+    },
+    "SERENA": {
+        "ticker": "SRNA3",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Energia Elétrica"
+    },
+    "ORIZON": {
+        "ticker": "ORVR3",
+        "subsetor": "Utilidade Publica",
+        "segmento": "Água e Saneamento"
+    }
+}

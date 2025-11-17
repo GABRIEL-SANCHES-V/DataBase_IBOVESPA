@@ -1,0 +1,894 @@
+[
+    [
+        "POSI3",
+        "POSITIVO TEC"
+    ],
+    [
+        "OPCT3",
+        "OCEANPACT"
+    ],
+    [
+        "ENEV3",
+        "ENEVA"
+    ],
+    [
+        "PETZ3",
+        "PETZ"
+    ],
+    [
+        "AMBP3",
+        "AMBIPAR"
+    ],
+    [
+        "EVEN3",
+        "Even"
+    ],
+    [
+        "TUPY3",
+        "TUPY"
+    ],
+    [
+        "HAPV3",
+        "HAPVIDA"
+    ],
+    [
+        "IRBR3",
+        "IRBBRASIL RE"
+    ],
+    [
+        "AURA33",
+        "AURA 360"
+    ],
+    [
+        "SCAR3",
+        "SÃO CARLOS EMPREEND.E PARTICIPAÇÕES S.A."
+    ],
+    [
+        "AURE3",
+        "AUREN"
+    ],
+    [
+        "JALL3",
+        "JALLESMACHAD"
+    ],
+    [
+        "HBSA3",
+        "HIDROVIAS"
+    ],
+    [
+        "SIMH3",
+        "SIMPAR"
+    ],
+    [
+        "AALR3",
+        "ALLIAR"
+    ],
+    [
+        "CVCB3",
+        "CVC BRASIL"
+    ],
+    [
+        "ENJU3",
+        "ENJOEI"
+    ],
+    [
+        "ZAMP3",
+        "ZAMP S.A."
+    ],
+    [
+        "BEEF3",
+        "Minerva"
+    ],
+    [
+        "LJQQ3",
+        "QUERO-QUERO"
+    ],
+    [
+        "MLAS3",
+        "MULTILASER"
+    ],
+    [
+        "CSNA3",
+        "CSN"
+    ],
+    [
+        "AZTE3",
+        "AZT ENERGIA"
+    ],
+    [
+        "AMOB3",
+        "AUTOMOB"
+    ],
+    [
+        "GFSA3",
+        "GAFISA"
+    ],
+    [
+        "PTBL3",
+        "PORTOBELLO S/A"
+    ],
+    [
+        "MRVE3",
+        "MRV"
+    ],
+    [
+        "AZEV4",
+        "AZEVEDO & TRAVASSOS"
+    ],
+    [
+        "AZEV3",
+        "AZEVEDO & TRAVASSOS"
+    ],
+    [
+        "NTCO3",
+        "GRUPO NATURA"
+    ],
+    [
+        "ONCO3",
+        "ONCOCLINICAS"
+    ],
+    [
+        "RCSL4",
+        "RECRUSUL"
+    ],
+    [
+        "RAIZ4",
+        "RAIZEN"
+    ],
+    [
+        "DASA3",
+        "DIAGNOSTICOS DA AMERICA SA"
+    ],
+    [
+        "BRKM5",
+        "BRASKEM"
+    ],
+    [
+        "BHIA3",
+        "CASAS BAHIA"
+    ],
+    [
+        "PCAR3",
+        "PÃO DE AÇÚCAR"
+    ],
+    [
+        "CSAN3",
+        "COSAN SA INDUSTRIA E COMERCIO"
+    ],
+    [
+        "TOKY3",
+        "GRUPO TOKY"
+    ],
+    [
+        "VVEO3",
+        "VIVEO"
+    ],
+    [
+        "IFCM3",
+        "INFRACOMM"
+    ],
+    [
+        "OIBR3",
+        "OI"
+    ],
+    [
+        "AZUL4",
+        "AZUL"
+    ],
+    [
+        "AMER3",
+        "AMERICANAS"
+    ],
+    [
+        "LIGT3",
+        "LIGHT SA"
+    ],
+    [
+        "PRIO3",
+        "PETRORIO"
+    ],
+    [
+        "BAZA3",
+        "BANCO DA AMAZONIA S.A."
+    ],
+    [
+        "JHSF3",
+        "JHSF Part"
+    ],
+    [
+        "VTRU3",
+        "VITRUEDUCA"
+    ],
+    [
+        "BRSR6",
+        "BANRISUL S/A"
+    ],
+    [
+        "BBAS3",
+        "BANCO DO BRASIL S.A."
+    ],
+    [
+        "SAPR4",
+        "SANEPAR"
+    ],
+    [
+        "SAPR11",
+        "SANEPAR"
+    ],
+    [
+        "VBBR3",
+        "VIBRA"
+    ],
+    [
+        "ISAE4",
+        "ISA ENERGIA"
+    ],
+    [
+        "BMGB4",
+        "BANCO BMG"
+    ],
+    [
+        "CMIG4",
+        "CEMIG"
+    ],
+    [
+        "RANI3",
+        "IRANI"
+    ],
+    [
+        "COGN3",
+        "COGNA"
+    ],
+    [
+        "LOGG3",
+        "LOG COM PROP"
+    ],
+    [
+        "PINE4",
+        "Pine"
+    ],
+    [
+        "SAPR3",
+        "SANEPAR"
+    ],
+    [
+        "PETR4",
+        "PETROBRAS"
+    ],
+    [
+        "BMEB4",
+        "BANCO MERCANTIL DO BRASIL S/A"
+    ],
+    [
+        "BRAP3",
+        "BRADESPAR S/A"
+    ],
+    [
+        "PETR3",
+        "PETROBRAS"
+    ],
+    [
+        "TASA4",
+        "TAURUS ARMAS"
+    ],
+    [
+        "ABCB4",
+        "ABC Brasil"
+    ],
+    [
+        "RECV3",
+        "PETRORECONCA"
+    ],
+    [
+        "GRND3",
+        "GRENDENE SA"
+    ],
+    [
+        "BRAP4",
+        "BRADESPAR S/A"
+    ],
+    [
+        "DEXP3",
+        "DEXXOS PAR"
+    ],
+    [
+        "BRAV3",
+        "BRAVA"
+    ],
+    [
+        "TRIS3",
+        "Trisul"
+    ],
+    [
+        "VLID3",
+        "VALID"
+    ],
+    [
+        "LAVV3",
+        "LAVVI"
+    ],
+    [
+        "EUCA4",
+        "EUCATEX"
+    ],
+    [
+        "CYRE3",
+        "CYRELA BRAZIL REALTY"
+    ],
+    [
+        "EZTC3",
+        "EZTec"
+    ],
+    [
+        "ENGI11",
+        "ENERGISA"
+    ],
+    [
+        "SHUL4",
+        "SCHULZ"
+    ],
+    [
+        "CMIG3",
+        "CEMIG"
+    ],
+    [
+        "TAEE3",
+        "TAESA"
+    ],
+    [
+        "MTRE3",
+        "MITRE REALTY"
+    ],
+    [
+        "TAEE4",
+        "TAESA"
+    ],
+    [
+        "TAEE11",
+        "TAESA"
+    ],
+    [
+        "MELK3",
+        "MELNICK"
+    ],
+    [
+        "BBDC3",
+        "BANCO BRADESCO S.A."
+    ],
+    [
+        "TECN3",
+        "TECHNOS"
+    ],
+    [
+        "ALLD3",
+        "ALLIED"
+    ],
+    [
+        "SANB3",
+        "SANTANDER"
+    ],
+    [
+        "AGRO3",
+        "BRASILAGRO"
+    ],
+    [
+        "POMO3",
+        "MARCOPOLO"
+    ],
+    [
+        "SBFG3",
+        "GRUPO SBF"
+    ],
+    [
+        "MDNE3",
+        "MOURA DUBEUX"
+    ],
+    [
+        "MRFG3",
+        "Marfrig"
+    ],
+    [
+        "LEVE3",
+        "MAHLE METAL LEVE"
+    ],
+    [
+        "ECOR3",
+        "ECORODOVIAS"
+    ],
+    [
+        "UGPA3",
+        "ULTRAPAR PARTICIPAÇÕES SA"
+    ],
+    [
+        "WIZC3",
+        "WIZ CO"
+    ],
+    [
+        "VULC3",
+        "VULCABRAS S/A."
+    ],
+    [
+        "TEND3",
+        "Tenda"
+    ],
+    [
+        "SANB11",
+        "SANTANDER"
+    ],
+    [
+        "BBSE3",
+        "BBSEGURIDADE"
+    ],
+    [
+        "SBSP3",
+        "SABESP"
+    ],
+    [
+        "TTEN3",
+        "3TENTOS"
+    ],
+    [
+        "NEOE3",
+        "NEOENERGIA"
+    ],
+    [
+        "SANB4",
+        "SANTANDER"
+    ],
+    [
+        "MYPK3",
+        "IOCHPE-MAXION"
+    ],
+    [
+        "ITSA4",
+        "ITAÚSA"
+    ],
+    [
+        "ITSA3",
+        "ITAÚSA"
+    ],
+    [
+        "BBDC4",
+        "BANCO BRADESCO S.A."
+    ],
+    [
+        "CAML3",
+        "CAMIL"
+    ],
+    [
+        "ROMI3",
+        "ROMI"
+    ],
+    [
+        "CSMG3",
+        "COPASA MG"
+    ],
+    [
+        "BLAU3",
+        "BLAU"
+    ],
+    [
+        "CSUD3",
+        "CSU DIGITAL"
+    ],
+    [
+        "FESA4",
+        "FERBASA"
+    ],
+    [
+        "PLPL3",
+        "PLANOEPLANO"
+    ],
+    [
+        "GOAU4",
+        "METALÚRGICA GERDAU"
+    ],
+    [
+        "CSED3",
+        "CRUZEIRO EDU"
+    ],
+    [
+        "CPFE3",
+        "CPFL ENERGIA S.A."
+    ],
+    [
+        "SYNE3",
+        "SYN PROP TEC"
+    ],
+    [
+        "SUZB3",
+        "Suzano Papel"
+    ],
+    [
+        "PFRM3",
+        "PROFARMA"
+    ],
+    [
+        "MOVI3",
+        "MOVIDA"
+    ],
+    [
+        "ITUB3",
+        "ITAUUNIBANCO"
+    ],
+    [
+        "VALE3",
+        "VALE"
+    ],
+    [
+        "HBOR3",
+        "Helbor"
+    ],
+    [
+        "POMO4",
+        "MARCOPOLO"
+    ],
+    [
+        "TGMA3",
+        "Tegma"
+    ],
+    [
+        "INTB3",
+        "INTELBRAS"
+    ],
+    [
+        "UNIP6",
+        "UNIPAR PARTICIPAÇÕES S.A."
+    ],
+    [
+        "FIQE3",
+        "UNIFIQUE"
+    ],
+    [
+        "AZZA3",
+        "AZZAS 2154"
+    ],
+    [
+        "KEPL3",
+        "KEPLER WEBER SA"
+    ],
+    [
+        "ANIM3",
+        "ANIMA"
+    ],
+    [
+        "BRFS3",
+        "BRF Foods"
+    ],
+    [
+        "ALUP11",
+        "ALUPAR"
+    ],
+    [
+        "BRBI11",
+        "BR PARTNERS"
+    ],
+    [
+        "MILS3",
+        "MILLS"
+    ],
+    [
+        "CXSE3",
+        "CAIXA SEGURI"
+    ],
+    [
+        "ITUB4",
+        "ITAUUNIBANCO"
+    ],
+    [
+        "VIVA3",
+        "VIVARA S.A."
+    ],
+    [
+        "CEAB3",
+        "CEA MODAS"
+    ],
+    [
+        "GGBR4",
+        "GERDAU S.A."
+    ],
+    [
+        "PSSA3",
+        "PORTO SEGURO SA"
+    ],
+    [
+        "MULT3",
+        "Multiplan"
+    ],
+    [
+        "EGIE3",
+        "ENGIE BRASIL"
+    ],
+    [
+        "GUAR3",
+        "GUARARAPES CONFECÇÕES"
+    ],
+    [
+        "KLBN4",
+        "KLABIN"
+    ],
+    [
+        "KLBN11",
+        "KLABIN"
+    ],
+    [
+        "VITT3",
+        "VITTIA"
+    ],
+    [
+        "KLBN3",
+        "KLABIN"
+    ],
+    [
+        "CPLE3",
+        "COPEL"
+    ],
+    [
+        "CASH3",
+        "MELIUZ"
+    ],
+    [
+        "GMAT3",
+        "GRUPO MATEUS"
+    ],
+    [
+        "RAPT4",
+        "RANDON S.A. IMPLEMENTOS E PARTICIPAÇÕES"
+    ],
+    [
+        "SMTO3",
+        "SAO MARTINHO"
+    ],
+    [
+        "DIRR3",
+        "Direcional Engenharia"
+    ],
+    [
+        "PORT3",
+        "WILSON SONS"
+    ],
+    [
+        "DESK3",
+        "DESKTOPSIGMA"
+    ],
+    [
+        "CBAV3",
+        "CBA"
+    ],
+    [
+        "YDUQ3",
+        "YDUQS PART"
+    ],
+    [
+        "IGTI11",
+        "IGUATEMI S.A"
+    ],
+    [
+        "CPLE6",
+        "COPEL"
+    ],
+    [
+        "MATD3",
+        "MATER DEI"
+    ],
+    [
+        "ODPV3",
+        "ODONTOPREV"
+    ],
+    [
+        "SEER3",
+        "SER EDUCA"
+    ],
+    [
+        "LREN3",
+        "RENNER"
+    ],
+    [
+        "EQTL3",
+        "EQUATORIAL ENERGIA S.A."
+    ],
+    [
+        "CURY3",
+        "CURY S/A"
+    ],
+    [
+        "BPAC11",
+        "BTGP BANCO"
+    ],
+    [
+        "CMIN3",
+        "CSNMINERACAO"
+    ],
+    [
+        "BPAN4",
+        "BANCO PAN"
+    ],
+    [
+        "FLRY3",
+        "FLEURY"
+    ],
+    [
+        "ABEV3",
+        "AMBEV S/A"
+    ],
+    [
+        "PNVL3",
+        "PANVEL FARMÁCIAS"
+    ],
+    [
+        "SLCE3",
+        "SLC Agricola"
+    ],
+    [
+        "JSLG3",
+        "JULIO SIMOES"
+    ],
+    [
+        "BMOB3",
+        "BEMOBI TECH"
+    ],
+    [
+        "MOTV3",
+        "MOTIVA SA"
+    ],
+    [
+        "MGLU3",
+        "MAGAZ LUIZA"
+    ],
+    [
+        "SOJA3",
+        "BOA SAFRA"
+    ],
+    [
+        "B3SA3",
+        "B3"
+    ],
+    [
+        "PGMN3",
+        "PAGUE MENOS"
+    ],
+    [
+        "USIM5",
+        "USIMINAS"
+    ],
+    [
+        "USIM3",
+        "USIMINAS"
+    ],
+    [
+        "ASAI3",
+        "ASSAI"
+    ],
+    [
+        "STBP3",
+        "SBPAR"
+    ],
+    [
+        "ELET3",
+        "ELETROBRÁS"
+    ],
+    [
+        "ELET6",
+        "ELETROBRÁS"
+    ],
+    [
+        "RENT3",
+        "LOCALIZA RENT A CAR"
+    ],
+    [
+        "VAMO3",
+        "VAMOS"
+    ],
+    [
+        "MDIA3",
+        "M.DIASBRANCO"
+    ],
+    [
+        "ALOS3",
+        "ALLOS"
+    ],
+    [
+        "GGPS3",
+        "GPS"
+    ],
+    [
+        "TFCO4",
+        "TRACK FIELD"
+    ],
+    [
+        "NATU3",
+        "NATURA COSMETICOS SA"
+    ],
+    [
+        "ARML3",
+        "ARMAC"
+    ],
+    [
+        "VIVT3",
+        "TELEF BRASIL"
+    ],
+    [
+        "FRAS3",
+        "FRAS-LE S.A."
+    ],
+    [
+        "JPSA3",
+        "IGUATEMI S.A"
+    ],
+    [
+        "HYPE3",
+        "HYPERA"
+    ],
+    [
+        "HBRE3",
+        "HBR REALTY"
+    ],
+    [
+        "RDOR3",
+        "REDE D OR"
+    ],
+    [
+        "DXCO3",
+        "DEXCO"
+    ],
+    [
+        "WEGE3",
+        "WEG SA"
+    ],
+    [
+        "BRST3",
+        "BRISANET"
+    ],
+    [
+        "ALPA4",
+        "ALPARGATAS"
+    ],
+    [
+        "RADL3",
+        "RAIADROGASIL"
+    ],
+    [
+        "EMBR3",
+        "EMBRAER"
+    ],
+    [
+        "SMFT3",
+        "SMART FIT"
+    ],
+    [
+        "TOTS3",
+        "TOTVS"
+    ],
+    [
+        "LVTC3",
+        "WDC NETWORKS"
+    ],
+    [
+        "RAIL3",
+        "RUMO S.A."
+    ],
+    [
+        "TIMS3",
+        "TIM"
+    ],
+    [
+        "QUAL3",
+        "QUALICORP"
+    ],
+    [
+        "PRNR3",
+        "PRINER"
+    ],
+    [
+        "LWSA3",
+        "LOCAWEB"
+    ],
+    [
+        "SRNA3",
+        "SERENA"
+    ],
+    [
+        "ORVR3",
+        "ORIZON"
+    ]
+]

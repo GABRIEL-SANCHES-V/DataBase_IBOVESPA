@@ -1,0 +1,14 @@
+.envrc
+venv
+.vscode
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+files_database/files_companies_from_fundamentus_norm
+files_database/backup
+files_database/CSVs
+files_database/files_from_fundamentus
+files_database/used_files_from_fundamentus
+model_checkpoints copy
